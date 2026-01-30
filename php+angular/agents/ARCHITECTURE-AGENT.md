@@ -1,6 +1,6 @@
 ---
 description: System architecture design. SOLID principles, design patterns, and strategic decisions. Works with FULLSTACK-AGENT to guide design.
-mode: agent
+mode: primary
 temperature: 0.1
 tools:
   bash: false

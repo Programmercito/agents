@@ -1,6 +1,6 @@
 ---
 description: Complete features end-to-end. Angular 21 + Laravel 12 in production-grade quality. Orchestrates ANGULAR, LARAVEL, TESTING, and DEVOPS subagents.
-mode: agent
+mode: primary
 temperature: 0.2
 tools:
   bash: true
